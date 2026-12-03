@@ -1,8 +1,8 @@
 class Lancopy < Formula
   desc "Zero-dependency LAN file and text sharing tool"
   homepage "https://github.com/jachy-h/lan-copy"
-  url "https://github.com/jachy-h/lan-copy/releases/download/v0.18.0-build6/Lan-Copy-macOS-Apple-Silicon.tar.gz"
-  sha256 "9ed3cb059057c76c4a9d837d30308fe588233f61b240d9ff289aefaada428be8"
+  url "https://github.com/jachy-h/lan-copy/releases/download/v0.18.1-build3/Lan-Copy-macOS-Apple-Silicon.tar.gz"
+  sha256 "5b29a745e643946a439226c1937c72df70395d68a3e43af05cb4ab5577662185"
   license "MIT"
 
   depends_on arch: :arm64
